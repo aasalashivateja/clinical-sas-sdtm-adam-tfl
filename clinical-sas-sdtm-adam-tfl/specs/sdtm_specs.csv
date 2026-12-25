@@ -1,0 +1,37 @@
+Dataset,Variable,Label,Type,Source or derivation
+DM,STUDYID,Study Identifier,Char,Constant DRUGX-001
+DM,DOMAIN,Domain Abbreviation,Char,Constant DM
+DM,USUBJID,Unique Subject Identifier,Char,STUDYID-SITEID-SUBJID
+DM,SUBJID,Subject Identifier,Char,demog.SUBJID
+DM,RFSTDTC,Reference Start Date,Char,"exposure.EXSTDAT, ISO 8601"
+DM,RFENDTC,Reference End Date,Char,"exposure.EXENDAT, ISO 8601"
+DM,RFXSTDTC,First Study Treatment Date,Char,"exposure.EXSTDAT, ISO 8601"
+DM,RFXENDTC,Last Study Treatment Date,Char,"exposure.EXENDAT, ISO 8601"
+DM,RFICDTC,Informed Consent Date,Char,"demog.CONSDAT, ISO 8601"
+DM,SITEID,Study Site Identifier,Char,demog.SITEID
+DM,BRTHDTC,Date of Birth,Char,"demog.BRTHDAT, ISO 8601"
+DM,AGE,Age,Num,Completed years between birth date and consent date
+DM,AGEU,Age Units,Char,Constant YEARS
+DM,SEX,Sex,Char,First letter of demog.SEX (M or F)
+DM,RACE,Race,Char,Uppercase of demog.RACE
+DM,ETHNIC,Ethnicity,Char,Uppercase of demog.ETHNIC
+DM,ARMCD,Planned Arm Code,Char,DRUGX10 or PBO; blank if not randomised
+DM,ARM,Description of Planned Arm,Char,demog.TRT; blank if not randomised
+DM,ACTARMCD,Actual Arm Code,Char,"ARMCD if dosed, else blank"
+DM,ACTARM,Description of Actual Arm,Char,"ARM if dosed, else blank"
+DM,ARMNRS,Reason Arm and/or Actual Arm Is Null,Char,"SCREEN FAILURE or ASSIGNED, NOT TREATED"
+DM,COUNTRY,Country,Char,Constant IND
+AE,STUDYID,Study Identifier,Char,From DM
+AE,DOMAIN,Domain Abbreviation,Char,Constant AE
+AE,USUBJID,Unique Subject Identifier,Char,"From DM, matched on SUBJID"
+AE,AESEQ,Sequence Number,Num,"1, 2, 3 within USUBJID by start date and term"
+AE,AETERM,Reported Term,Char,Uppercase of ae.AETERM
+AE,AEDECOD,Dictionary-Derived Term,Char,"ae.AEDECOD (illustrative, not MedDRA)"
+AE,AEBODSYS,Body System or Organ Class,Char,ae.AEBODSYS (illustrative)
+AE,AESEV,Severity,Char,ae.AESEV
+AE,AESER,Serious Event,Char,ae.AESER
+AE,AEREL,Causality,Char,ae.AEREL
+AE,AESTDTC,Start Date,Char,"ae.AESTDAT, ISO 8601"
+AE,AEENDTC,End Date,Char,"ae.AEENDAT, ISO 8601"
+AE,AESTDY,Study Day of Start,Num,"AESTDAT-RFSTDTC, plus 1 if on or after RFSTDTC"
+AE,AEENDY,Study Day of End,Num,"AEENDAT-RFSTDTC, plus 1 if on or after RFSTDTC"

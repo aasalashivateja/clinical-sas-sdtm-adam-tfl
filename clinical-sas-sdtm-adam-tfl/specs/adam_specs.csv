@@ -1,0 +1,15 @@
+Dataset,Variable,Label,Type,Source or derivation
+ADSL,"STUDYID, USUBJID, SUBJID, SITEID, AGE, AGEU, SEX, RACE, ETHNIC, ARM",As in DM,As in DM,Copied from DM
+ADSL,AGEGR1 / AGEGR1N,Pooled Age Group 1,Char / Num,"<40, 40-59, >=60"
+ADSL,SEXN,Sex (N),Num,"F=1, M=2"
+ADSL,TRT01P / TRT01PN,Planned Treatment,Char / Num,"ARM; Drug X=1, Placebo=2"
+ADSL,TRT01A / TRT01AN,Actual Treatment,Char / Num,"ACTARM; Drug X=1, Placebo=2"
+ADSL,TRTSDT,Date of First Exposure,Num,Numeric RFXSTDTC
+ADSL,TRTEDT,Date of Last Exposure,Num,Numeric RFXENDTC
+ADSL,TRTDURD,Treatment Duration (Days),Num,TRTEDT-TRTSDT+1
+ADSL,ITTFL,Intent-To-Treat Population Flag,Char,"Y if randomised, else N"
+ADSL,SAFFL,Safety Population Flag,Char,"Y if dosed, else N"
+ADAE,SDTM AE variables,As in AE,As in AE,Copied from AE
+ADAE,"AGE, SEX, TRT01A, TRT01AN, TRTSDT, TRTEDT, SAFFL",As in ADSL,As in ADSL,Merged from ADSL by USUBJID
+ADAE,ASTDT / AENDT,Analysis Start / End Date,Num,Numeric AESTDTC / AEENDTC
+ADAE,TRTEMFL,Treatment Emergent Analysis Flag,Char,Y if SAFFL=Y and TRTSDT<=ASTDT<=TRTEDT+30

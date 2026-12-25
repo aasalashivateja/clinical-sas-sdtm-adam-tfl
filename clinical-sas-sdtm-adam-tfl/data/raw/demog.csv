@@ -1,0 +1,33 @@
+SUBJID,SITEID,BRTHDAT,SEX,RACE,ETHNIC,CONSDAT,RANDDAT,TRT
+001,101,1962-06-17,Male,Asian,Not Hispanic or Latino,2025-01-10,2025-01-17,Drug X 10 mg
+002,101,1961-08-01,Female,Asian,Not Hispanic or Latino,2025-01-14,2025-01-21,Placebo
+003,101,1973-08-05,Female,Asian,Not Hispanic or Latino,2025-01-18,2025-01-25,Drug X 10 mg
+004,101,1962-07-17,Female,White,Not Hispanic or Latino,2025-01-22,2025-01-29,Placebo
+005,101,2000-10-14,Female,Asian,Not Hispanic or Latino,2025-01-26,2025-02-02,Drug X 10 mg
+006,101,2000-09-09,Female,Asian,Not Hispanic or Latino,2025-01-30,2025-02-06,Placebo
+007,101,1978-04-09,Female,Black or African American,Not Hispanic or Latino,2025-02-03,,
+008,101,1987-08-26,Female,Asian,Not Hispanic or Latino,2025-02-07,2025-02-14,Placebo
+009,101,1983-03-14,Female,Asian,Not Hispanic or Latino,2025-02-11,2025-02-18,Drug X 10 mg
+010,101,1992-09-27,Male,Asian,Not Hispanic or Latino,2025-02-15,2025-02-22,Placebo
+011,101,1994-01-25,Female,Asian,Not Hispanic or Latino,2025-02-19,2025-02-26,Drug X 10 mg
+012,101,1975-11-19,Female,Asian,Not Hispanic or Latino,2025-02-23,2025-03-02,Placebo
+013,101,1992-05-17,Female,White,Not Hispanic or Latino,2025-02-27,2025-03-06,Drug X 10 mg
+014,101,1956-09-16,Female,Asian,Not Hispanic or Latino,2025-03-03,2025-03-10,Placebo
+015,101,1992-09-07,Female,Asian,Not Hispanic or Latino,2025-03-07,2025-03-14,Drug X 10 mg
+016,101,1993-04-22,Male,White,Not Hispanic or Latino,2025-03-11,2025-03-18,Placebo
+017,102,1983-11-07,Female,Asian,Not Hispanic or Latino,2025-03-15,2025-03-22,Drug X 10 mg
+018,102,1966-05-15,Female,White,Not Hispanic or Latino,2025-03-19,2025-03-26,Placebo
+019,102,1968-04-01,Male,Black or African American,Not Hispanic or Latino,2025-03-23,2025-03-30,Drug X 10 mg
+020,102,1962-10-23,Female,Asian,Not Hispanic or Latino,2025-03-27,2025-04-03,Placebo
+021,102,1998-01-25,Female,Asian,Not Hispanic or Latino,2025-03-31,2025-04-07,Drug X 10 mg
+022,102,1955-07-28,Female,White,Not Hispanic or Latino,2025-04-04,2025-04-11,Placebo
+023,102,1961-04-01,Female,Asian,Not Hispanic or Latino,2025-04-08,,
+024,102,1961-11-18,Female,Asian,Not Hispanic or Latino,2025-04-12,2025-04-19,Placebo
+025,102,1987-11-09,Female,Asian,Not Hispanic or Latino,2025-04-16,2025-04-23,Drug X 10 mg
+026,102,2002-12-14,Male,Asian,Not Hispanic or Latino,2025-04-20,2025-04-27,Placebo
+027,102,1989-06-07,Male,Asian,Not Hispanic or Latino,2025-04-24,2025-05-01,Drug X 10 mg
+028,102,1982-10-05,Female,White,Not Hispanic or Latino,2025-04-28,2025-05-05,Placebo
+029,102,1971-03-08,Male,Asian,Not Hispanic or Latino,2025-05-02,2025-05-09,Drug X 10 mg
+030,102,1996-09-27,Female,Asian,Not Hispanic or Latino,2025-05-06,2025-05-13,Placebo
+031,102,1997-01-21,Male,Black or African American,Not Hispanic or Latino,2025-05-10,2025-05-17,Drug X 10 mg
+032,102,1969-09-27,Female,Asian,Not Hispanic or Latino,2025-05-14,2025-05-21,Placebo

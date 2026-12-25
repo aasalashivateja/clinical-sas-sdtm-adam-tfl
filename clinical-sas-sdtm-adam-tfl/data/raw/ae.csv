@@ -1,0 +1,45 @@
+SUBJID,AETERM,AEDECOD,AEBODSYS,AESTDAT,AEENDAT,AESEV,AESER,AEREL
+001,Skin rash,Rash,Skin disorders,2025-02-09,2025-02-13,MODERATE,N,RELATED
+001,Headache,Headache,Nervous system disorders,2025-02-05,2025-02-06,MILD,N,NOT RELATED
+002,Nausea,Nausea,Gastrointestinal disorders,2025-02-01,2025-02-04,MODERATE,N,RELATED
+002,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-01-23,2025-01-28,SEVERE,N,NOT RELATED
+003,Fever,Pyrexia,General disorders,2025-02-07,2025-02-08,MODERATE,N,NOT RELATED
+004,Common cold,Nasopharyngitis,Infections and infestations,2025-02-13,2025-02-18,SEVERE,N,RELATED
+004,Common cold,Nasopharyngitis,Infections and infestations,2025-02-05,2025-02-07,MILD,N,RELATED
+005,Head ache,Headache,Nervous system disorders,2025-02-22,2025-02-28,MODERATE,N,NOT RELATED
+006,Tiredness,Fatigue,General disorders,2025-02-12,2025-02-15,MILD,N,RELATED
+006,Headache,Headache,Nervous system disorders,2025-02-10,2025-02-16,MODERATE,N,NOT RELATED
+008,Fever,Pyrexia,General disorders,2025-03-11,2025-03-12,MODERATE,N,NOT RELATED
+009,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-02-21,2025-02-23,MODERATE,N,RELATED
+009,Fever,Pyrexia,General disorders,2025-02-18,2025-02-19,MILD,N,NOT RELATED
+012,Common cold,Nasopharyngitis,Infections and infestations,2025-03-06,2025-03-11,SEVERE,N,NOT RELATED
+012,Head ache,Headache,Nervous system disorders,2025-03-15,2025-03-21,MILD,N,RELATED
+013,Feeling sick,Nausea,Gastrointestinal disorders,2025-03-18,2025-03-19,MILD,N,NOT RELATED
+013,Head ache,Headache,Nervous system disorders,2025-03-07,2025-03-10,MODERATE,N,RELATED
+014,Head ache,Headache,Nervous system disorders,2025-03-25,2025-03-29,MILD,N,RELATED
+016,Dizzy,Dizziness,Nervous system disorders,2025-03-19,2025-03-25,SEVERE,N,RELATED
+017,Skin rash,Rash,Skin disorders,2025-03-28,2025-04-02,MILD,N,RELATED
+017,Dizzy,Dizziness,Nervous system disorders,2025-04-03,2025-04-06,MODERATE,N,NOT RELATED
+017,Head ache,Headache,Nervous system disorders,2025-04-03,2025-04-06,MILD,N,NOT RELATED
+018,Dizzy,Dizziness,Nervous system disorders,2025-04-05,2025-04-10,MODERATE,N,NOT RELATED
+018,Head ache,Headache,Nervous system disorders,2025-04-11,2025-04-16,MILD,N,RELATED
+019,Skin rash,Rash,Skin disorders,2025-04-24,2025-04-30,MILD,N,RELATED
+019,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-04-04,2025-04-07,SEVERE,N,RELATED
+020,Nausea,Nausea,Gastrointestinal disorders,2025-04-24,2025-04-29,MILD,N,RELATED
+020,Nausea,Nausea,Gastrointestinal disorders,2025-04-06,2025-04-10,MILD,N,RELATED
+021,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-04-15,2025-04-20,MILD,N,NOT RELATED
+021,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-04-12,2025-04-15,MILD,N,RELATED
+024,Common cold,Nasopharyngitis,Infections and infestations,2025-04-20,2025-04-24,MODERATE,N,RELATED
+024,Common cold,Nasopharyngitis,Infections and infestations,2025-05-03,2025-05-07,MILD,N,NOT RELATED
+026,Head ache,Headache,Nervous system disorders,2025-05-06,2025-05-10,MODERATE,N,RELATED
+027,Head ache,Headache,Nervous system disorders,2025-05-04,2025-05-05,MILD,N,NOT RELATED
+027,Common cold,Nasopharyngitis,Infections and infestations,2025-05-21,2025-05-27,MILD,N,RELATED
+028,Feeling sick,Nausea,Gastrointestinal disorders,2025-05-29,2025-06-02,MILD,N,RELATED
+028,Dizzy,Dizziness,Nervous system disorders,2025-05-22,2025-05-23,SEVERE,N,NOT RELATED
+029,Fever,Pyrexia,General disorders,2025-05-22,2025-05-25,MODERATE,N,RELATED
+029,Common cold,Nasopharyngitis,Infections and infestations,2025-05-11,2025-05-13,SEVERE,N,RELATED
+031,Skin rash,Rash,Skin disorders,2025-05-21,2025-05-27,MODERATE,N,NOT RELATED
+032,Loose motions,Diarrhoea,Gastrointestinal disorders,2025-06-04,2025-06-10,MODERATE,N,NOT RELATED
+001,Headache,Headache,Nervous system disorders,2025-01-14,2025-01-15,MILD,N,NOT RELATED
+005,Severe fever,Pyrexia,General disorders,2025-02-11,2025-02-15,SEVERE,Y,NOT RELATED
+012,Severe vomiting,Vomiting,Gastrointestinal disorders,2025-03-11,2025-03-15,SEVERE,Y,NOT RELATED
